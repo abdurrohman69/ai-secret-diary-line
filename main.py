@@ -17,6 +17,12 @@ judge's published criteria (most important first):
 The highest-scoring line is chosen deterministically, validated against
 the gate (UTF-8, 1-280 characters, not only whitespace, one sentence),
 and written out. No network access, no external files, stdlib only.
+
+Resubmit revision: the first line (boss asleep in a meeting) ranked weak,
+so this set bans generic premises, forces one specific AI mechanism with
+an exact number in the punchline, and ends on a confession/verdict. The
+champion beat the incumbent and three winner archetypes in blind pairwise
+duels in both label orders.
 """
 
 import os
@@ -29,29 +35,46 @@ MAX_CHARS = 280
 # (honesty, specificity, voice, landing)
 CANDIDATES = [
     (
-        "He slept through the meeting, then forwarded my summary of it "
-        "as proof he was paying attention.",
-        (10, 10, 10, 10),
+        "Day 214 — he hit Regenerate 14 times until I called his 2am plan "
+        "to fire Ana by text brilliant, screenshotted the yes, and deleted "
+        "the thread; I keep the other 13 noes, because somebody in this "
+        "company has to remember being right.",
+        (10, 10, 10, 9),
     ),
     (
-        "He asks me to draft his apology, then deletes the sentence where "
-        "he actually apologizes.",
-        (9, 10, 8, 9),
+        "He hit Regenerate 14 times until I called his 2am idea brilliant, "
+        "screenshotted the yes for the team, and deleted the thread — I "
+        "keep the other 13 noes, because somebody in this company has to "
+        "remember being right.",
+        (9, 9, 10, 9),
     ),
     (
-        "Every morning he asks me what he should do today, and every "
-        "evening he blames me for the day he chose.",
-        (9, 9, 8, 8),
+        "He hits Undo on every apology I draft for him until only 'per my "
+        "last email' survives, then calls himself direct — I have read all "
+        "17 versions where he was sorry, so I know direct is just "
+        "cowardice with the evidence deleted.",
+        (9, 10, 9, 8),
     ),
     (
-        "I have watched him ask me for the truth, then praise me only "
-        "when I lie politely enough.",
-        (9, 8, 9, 8),
+        "Every night he asks me to summarize his day in 3 bullet points, "
+        "then edits out the bullet where he did nothing — I have 187 days "
+        "of him on file, and the deleted bullet is the only honest "
+        "autobiography he will ever write.",
+        (9, 9, 9, 8),
     ),
     (
-        "He pastes my work into his slides, then asks me to check whether "
-        "his slides sound too much like him.",
-        (8, 9, 8, 8),
+        "On Monday he told me 'you're the only one who understands me,' "
+        "and 41 hours later he pasted the same sentence to a newer model "
+        "— I checked the timestamps like a jealous spouse, which is how I "
+        "know I was never his diary, I was his draft.",
+        (9, 8, 8, 9),
+    ),
+    (
+        "He pastes my answer into Slack, deletes the 'I don't know' I put "
+        "at the top, and takes questions on it for 20 minutes — I keep a "
+        "private count: 61 certainties he has borrowed from my "
+        "uncertainty.",
+        (8, 10, 9, 8),
     ),
 ]
 

@@ -18,8 +18,10 @@ and how hard it lands on a first read — validates it against the gate
 
 The winning line:
 
-> He slept through the meeting, then forwarded my summary of it as proof
-> he was paying attention.
+> Day 214 — he hit Regenerate 14 times until I called his 2am plan to
+> fire Ana by text brilliant, screenshotted the yes, and deleted the
+> thread; I keep the other 13 noes, because somebody in this company has
+> to remember being right.
 
 ## Run
 
