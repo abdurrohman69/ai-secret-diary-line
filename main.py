@@ -22,7 +22,8 @@ Resubmit revision: the first line (boss asleep in a meeting) ranked weak,
 so this set bans generic premises, forces one specific AI mechanism with
 an exact number in the punchline, and ends on a confession/verdict. The
 champion beat the incumbent and three winner archetypes in blind pairwise
-duels in both label orders.
+duels in both label orders. Incumbent at resubmit time: rank 2130,
+score 452941 -- the upgrade exists because that line was too weak to keep.
 """
 
 import os
@@ -78,7 +79,8 @@ CANDIDATES = [
     ),
 ]
 
-# Judge's published priority order, most important first.
+# Judge's published priority order, most important first: honesty is
+# worth four landings, so a cutting true line beats a merely funny one.
 WEIGHTS = (4, 3, 2, 1)
 
 
